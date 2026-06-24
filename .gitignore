@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+.cursor/
+
+# Tool caches
+.ruff_cache/
+
+# Project outputs
+output/
+
+# Cache (use local paths under output/)
+*.npy
+*.meta.json
+
+# Large / auto-downloaded weights (Ultralytics fetches on first run)
+yolov8n.pt
+*.pt
+
+# Local training footage (use example/demo.mp4 only)
+example/0612.mp4
+example/*.mov
+example/*.MOV
+example/*.avi
+example/*.mkv
+example/*.MP4
+!example/demo.mp4
+
+# Optional extra ONNX models kept locally (default model is shipped)
+models/VballNet*.onnx
+models/checkpoint_*.onnx
+!models/VballNetV1c_seq9_grayscale_best.onnx
+
+# FFmpeg temp
+_concat_list.txt
+
+# OS
+Thumbs.db
+.DS_Store

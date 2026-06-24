@@ -1,0 +1,10 @@
+# Python dependencies for volleyball-clip.
+# System requirements (install separately): FFmpeg with HEVC decode support.
+# YOLOv8n weights (yolov8n.pt) are downloaded automatically on first person-detection run.
+
+ultralytics>=8.0.0,<9.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0,<3.0.0
+tqdm>=4.65.0
+onnxruntime>=1.16.0
+pandas>=2.0.0

@@ -1,0 +1,32 @@
+Volleyball Clip
+Copyright (C) 2026 Volleyball Clip contributors
+
+This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
+See the LICENSE file for the full license text.
+
+---
+
+Third-party components and attribution
+
+1. Person detection — Ultralytics YOLOv8n
+   - Project: https://github.com/ultralytics/ultralytics
+   - License: GNU Affero General Public License v3.0 (AGPL-3.0)
+   - Weights (yolov8n.pt) are downloaded automatically on first run and are
+     also subject to Ultralytics licensing terms.
+   - Commercial use without open-sourcing may require an Ultralytics Enterprise
+     License: https://www.ultralytics.com/license
+
+2. Ball tracking inference — fast-volleyball-tracking-inference
+   - Project: https://github.com/asigatchov/fast-volleyball-tracking-inference
+   - Author: asigatchov
+   - License: MIT License
+   - Portions of the ball detection pipeline (ONNX inference, heatmap
+     post-processing, and visualization tooling) are adapted from this
+     repository.
+
+3. ONNX model weights (VballNet)
+   - See models/README.md for model-specific terms.
+
+4. FFmpeg — https://ffmpeg.org/ (LGPL/GPL depending on build)
+
+5. ONNX Runtime — https://onnxruntime.ai/

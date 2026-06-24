@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "volleyball-clip"
+version = "0.1.0"
+description = "Clip volleyball training videos by person (YOLO), ball (ONNX), or both"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "AGPL-3.0" }
+authors = [{ name = "Volleyball Clip contributors" }]
+dependencies = [
+    "ultralytics>=8.0.0,<9.0.0",
+    "opencv-python>=4.8.0",
+    "numpy>=1.24.0,<3.0.0",
+    "tqdm>=4.65.0",
+    "onnxruntime>=1.16.0",
+    "pandas>=2.0.0",
+]
+
+[project.scripts]
+volleyball-clip = "cli:main"
+volleyball-clip-person = "main:main"
+volleyball-clip-ball = "main_ball:main"
+volleyball-clip-both = "main_both:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0.0", "ruff>=0.4.0"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = [
+    "cli",
+    "main",
+    "main_ball",
+    "main_both",
+    "detector",
+    "ball_detector",
+    "auto_threshold",
+    "ball_pipeline",
+    "segments",
+    "exporter",
+    "opencv_exporter",
+    "ffmpeg_utils",
+    "pipeline",
+    "cache_utils",
+    "mask_analysis",
+    "intersect",
+    "debug_export",
+    "paths",
+    "defaults",
+    "export_intersect",
+    "compare_pipelines",
+    "sweep_threshold",
+    "tune_ball",
+    "find_ball",
+    "batch_ball_export",
+    "run_auto_demo",
+    "bench_stride",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
