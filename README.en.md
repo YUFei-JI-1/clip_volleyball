@@ -233,26 +233,31 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-This project is released under the **[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)**.
+This repository's own source code is distributed under the **[GNU Affero General Public License v3.0](LICENSE)**.
 
-### Why AGPL-3.0?
+### How that applies here
 
-The person-detection pipeline depends on **[Ultralytics YOLO](https://github.com/ultralytics/ultralytics)** and **`yolov8n.pt`**, which are licensed under **AGPL-3.0** by default.
+- The person-detection part depends on **[Ultralytics YOLO](https://github.com/ultralytics/ultralytics)**, whose GitHub repository is published under **AGPL-3.0** and also references a separate enterprise/commercial licensing path.
+- Parts of the ball-detection implementation were adapted from **[fast-volleyball-tracking-inference](https://github.com/asigatchov/fast-volleyball-tracking-inference)**, whose GitHub repository is published under **MIT**.
+- This repository therefore keeps the project itself under **AGPL-3.0**, while preserving attribution and the upstream MIT notice for the adapted ball-tracking material.
 
-If you need YOLO in a **closed-source or commercial product** without open-sourcing your application, obtain an **[Ultralytics Enterprise License](https://www.ultralytics.com/license)** separately.
+### Important distinction
 
-### Other components
+The AGPL-3.0 license in this repository applies to this repository as a whole, but it does **not** erase the original MIT permission notice for upstream material adapted from `fast-volleyball-tracking-inference`.
 
-| Component | License | Notes |
-|-----------|---------|-------|
-| This project's source code | AGPL-3.0 | See [LICENSE](LICENSE) |
-| Ultralytics YOLO / YOLOv8n | AGPL-3.0 | Auto-downloaded weights |
-| [fast-volleyball-tracking-inference](https://github.com/asigatchov/fast-volleyball-tracking-inference) | MIT | Ball inference adapted from this repo |
-| VballNet ONNX weights | See [models/README.md](models/README.md) | Separate from code license |
-| FFmpeg | LGPL/GPL (build-dependent) | External binary |
+### Third-party components
+
+| Component | Public upstream license | Notes |
+|-----------|-------------------------|-------|
+| This repository's original code | AGPL-3.0 | See [LICENSE](LICENSE) |
+| Ultralytics YOLO / `ultralytics` | AGPL-3.0 | Upstream repository license |
+| `yolov8n.pt` | Ultralytics distribution terms | Downloaded by Ultralytics on first use; not stored in this repo |
+| `fast-volleyball-tracking-inference` | MIT | Adapted code and bundled model attribution preserved in [NOTICE](NOTICE) |
+| Bundled VballNet ONNX files from that upstream line | MIT, based on the upstream repository-level license visible on GitHub as of July 4, 2026 | No separate model-specific license file was present in the upstream repository at review time |
 | ONNX Runtime | MIT | Python dependency |
+| FFmpeg | LGPL/GPL depending on build | External binary, not part of this repository |
 
-See [NOTICE](NOTICE) for attribution details.
+See [NOTICE](NOTICE) and [models/README.md](models/README.md) for attribution details and the scope of the bundled model files.
 
 ## Acknowledgments
 

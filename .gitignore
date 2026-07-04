@@ -18,6 +18,7 @@ venv/
 
 # Tool caches
 .ruff_cache/
+.pytest_cache/
 
 # Project outputs
 output/

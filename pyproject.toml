@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,8 +8,23 @@ version = "0.1.0"
 description = "Clip volleyball training videos by person (YOLO), ball (ONNX), or both"
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "AGPL-3.0" }
+license = "AGPL-3.0-only"
+license-files = ["LICENSE", "NOTICE"]
 authors = [{ name = "Volleyball Clip contributors" }]
+keywords = ["volleyball", "video", "clipping", "yolo", "onnx", "sports-video"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
 dependencies = [
     "ultralytics>=8.0.0,<9.0.0",
     "opencv-python>=4.8.0",
@@ -27,6 +42,12 @@ volleyball-clip-both = "main_both:main"
 
 [project.optional-dependencies]
 dev = ["pytest>=7.0.0", "ruff>=0.4.0"]
+
+[project.urls]
+Homepage = "https://github.com/YUFei-JI-1/volleyball_clip"
+Repository = "https://github.com/YUFei-JI-1/volleyball_clip"
+Issues = "https://github.com/YUFei-JI-1/volleyball_clip/issues"
+Changelog = "https://github.com/YUFei-JI-1/volleyball_clip/blob/main/CHANGELOG.md"
 
 [tool.setuptools]
 package-dir = { "" = "src" }

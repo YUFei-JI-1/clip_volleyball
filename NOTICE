@@ -8,11 +8,12 @@ See the LICENSE file for the full license text.
 
 Third-party components and attribution
 
-1. Person detection — Ultralytics YOLOv8n
+1. Person detection — Ultralytics YOLO
    - Project: https://github.com/ultralytics/ultralytics
    - License: GNU Affero General Public License v3.0 (AGPL-3.0)
-   - Weights (yolov8n.pt) are downloaded automatically on first run and are
-     also subject to Ultralytics licensing terms.
+   - The upstream GitHub repository publicly shows AGPL-3.0.
+   - Weights such as `yolov8n.pt` are downloaded automatically on first run
+     and remain subject to Ultralytics distribution/licensing terms.
    - Commercial use without open-sourcing may require an Ultralytics Enterprise
      License: https://www.ultralytics.com/license
 
@@ -20,13 +21,44 @@ Third-party components and attribution
    - Project: https://github.com/asigatchov/fast-volleyball-tracking-inference
    - Author: asigatchov
    - License: MIT License
+   - The upstream GitHub repository publicly shows a repository-level MIT
+     license.
    - Portions of the ball detection pipeline (ONNX inference, heatmap
      post-processing, and visualization tooling) are adapted from this
-     repository.
+     repository, and the upstream MIT notice is preserved below.
 
 3. ONNX model weights (VballNet)
-   - See models/README.md for model-specific terms.
+   - This repository bundles `models/VballNetV1c_seq9_grayscale_best.onnx`.
+   - Based on the upstream GitHub repository state reviewed on July 4, 2026,
+     the relevant upstream repository distributed ONNX models under a
+     repository-level MIT license and did not expose a separate model-specific
+     license file in `models/`.
+   - See models/README.md for the provenance note used by this repository.
 
 4. FFmpeg — https://ffmpeg.org/ (LGPL/GPL depending on build)
 
 5. ONNX Runtime — https://onnxruntime.ai/
+
+---
+
+MIT license notice for material adapted from fast-volleyball-tracking-inference
+
+Copyright (c) 2025 asigatchov
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -19,15 +19,19 @@
 python src/main_ball.py --input example/demo.mp4 --model models/VballNetV1c_seq9_grayscale_best.onnx
 ```
 
-### License (model weights)
+### License and provenance
 
-The ONNX weights shipped in this repository are provided for use with Volleyball Clip.
+The default ONNX file in this directory follows the public upstream licensing information that was visible when this repository was reviewed.
 
-- **Personal / educational use**: permitted.
-- **Commercial use or redistribution**: contact the model author before commercial deployment or republishing the weights separately.
-- **Attribution**: if you publish work using this model, credit the Volleyball Clip project and note the VballNet model lineage.
+- The main upstream reference used for the ball-tracking pipeline is **[fast-volleyball-tracking-inference](https://github.com/asigatchov/fast-volleyball-tracking-inference)**.
+- That upstream GitHub repository publicly shows a **repository-level MIT license**.
+- At review time, no separate license file was present specifically under the upstream `models/` directory.
 
-This is separate from the **AGPL-3.0 license** on the project source code (see root [LICENSE](../LICENSE)), which applies because the project integrates Ultralytics YOLO.
+For that reason, this repository treats the bundled VballNet ONNX file as distributed under the upstream repository-level **MIT** license, while preserving attribution in the root [NOTICE](../NOTICE) file.
+
+This is distinct from the root **AGPL-3.0** license for this repository's own source code (see [../LICENSE](../LICENSE)).
+
+If the upstream repository later publishes model-specific licensing terms that differ from the repository-level MIT license, those upstream terms should be followed for future redistribution.
 
 If the default ONNX file is missing after clone, run `python scripts/download_assets.py` or download it from [GitHub Releases](https://github.com/YUFei-JI-1/volleyball_clip/releases).
 

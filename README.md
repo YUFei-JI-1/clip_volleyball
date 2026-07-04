@@ -222,20 +222,31 @@ Ultralytics 会在首次人体检测时自动下载 `yolov8n.pt`（不在本仓�
 
 ## 许可与致谢
 
-本项目采用 **[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)**。人体检测依赖 Ultralytics YOLO（AGPL-3.0）；若在闭源或商业产品中集成 YOLO 且不愿开源应用，需另行购买 [Ultralytics Enterprise License](https://www.ultralytics.com/license)。
+本仓库**自行编写的源码**采用 **[GNU Affero General Public License v3.0](LICENSE)** 发布。
 
-### 组件许可
+### 这里的许可证关系
 
-| 组件 | 许可 | 说明 |
-|------|------|------|
-| 本项目源码 | AGPL-3.0 | 见 [LICENSE](LICENSE) |
-| Ultralytics YOLO / YOLOv8n | AGPL-3.0 | 首次运行自动下载 |
-| [fast-volleyball-tracking-inference](https://github.com/asigatchov/fast-volleyball-tracking-inference) | MIT | 球检测推理改编自此项目 |
-| VballNet ONNX 权重 | 见 [models/README.md](models/README.md) | 与源码许可分开 |
-| FFmpeg | LGPL/GPL（视构建而定） | 外部二进制 |
+- 人体检测部分依赖 **[Ultralytics YOLO](https://github.com/ultralytics/ultralytics)**；其 GitHub 仓库当前公开标注为 **AGPL-3.0**，并提供单独的企业/商业授权路径。
+- 球检测实现中的部分代码改写自 **[fast-volleyball-tracking-inference](https://github.com/asigatchov/fast-volleyball-tracking-inference)**；其 GitHub 仓库当前公开标注为 **MIT**。
+- 因此，本仓库整体继续以 **AGPL-3.0** 发布，同时保留上述 MIT 上游材料所要求的归属与许可说明。
+
+### 一个重要区分
+
+本仓库采用 AGPL-3.0，**并不意味着**来自 `fast-volleyball-tracking-inference` 的上游 MIT 许可声明会被抹除；对改写部分仍需保留原始 MIT 归属与许可文本。
+
+### 第三方组件
+
+| 组件 | 上游公开许可证 | 说明 |
+|------|----------------|------|
+| 本仓库原创代码 | AGPL-3.0 | 见 [LICENSE](LICENSE) |
+| Ultralytics YOLO / `ultralytics` | AGPL-3.0 | 上游仓库许可证 |
+| `yolov8n.pt` | Ultralytics 分发条款 | 首次运行由 Ultralytics 自动下载；本仓库不附带 |
+| `fast-volleyball-tracking-inference` | MIT | 改写代码与随附模型归属见 [NOTICE](NOTICE) |
+| 本仓库随附的 VballNet ONNX 文件 | 基于上游仓库级 MIT 许可证判断为 MIT（按 2026 年 7 月 4 日 GitHub 公示状态） | 复核时未见上游单独的模型子目录许可证文件 |
 | ONNX Runtime | MIT | Python 依赖 |
+| FFmpeg | LGPL/GPL（视构建而定） | 外部二进制，不属于本仓库源码 |
 
-完整致谢见 [NOTICE](NOTICE)。
+更具体的归属与模型说明见 [NOTICE](NOTICE) 与 [models/README.md](models/README.md)。
 
 ## 开发
 
